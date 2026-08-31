@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Moq" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="coverlet.collector">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\NXAI.Manufacturing\NXAI.Manufacturing.Application\NXAI.Manufacturing.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\NXAI.Manufacturing\NXAI.Manufacturing.Domain\NXAI.Manufacturing.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\NXAI.Manufacturing\NXAI.Manufacturing.Infrastructure\NXAI.Manufacturing.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Modules\NXAI.SupplyChain\NXAI.SupplyChain.Application.Contracts\NXAI.SupplyChain.Application.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

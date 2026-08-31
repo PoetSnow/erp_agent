@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.Helper\NXAI.Infra.Helper.csproj" />
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.Repository.EfCore.MySql\NXAI.Infra.Repository.EfCore.MySql.csproj" />
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.Repository.EfCore\NXAI.Infra.Repository.EfCore.csproj" />
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.Repository\NXAI.Infra.Repository.csproj" />
+    <ProjectReference Include="..\..\..\Shared\NXAI.Shared.Application\NXAI.Shared.Application.csproj" />
+    <ProjectReference Include="..\..\NXAI.MasterData\NXAI.MasterData.Application.Contracts\NXAI.MasterData.Application.Contracts.csproj" />
+    <ProjectReference Include="..\NXAI.Product.Application.Contracts\NXAI.Product.Application.Contracts.csproj" />
+    <ProjectReference Include="..\NXAI.Product.Domain\NXAI.Product.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

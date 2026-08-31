@@ -1,0 +1,17 @@
+global using System.Net;
+global using AutoMapper;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using NXAI.Infra.Core;
+global using NXAI.Infra.IdGenerater.Yitter;
+global using NXAI.Infra.Repository;
+global using NXAI.Product.Application.Contracts.Dtos;
+global using NXAI.Product.Application.Contracts.Interfaces;
+global using NXAI.Product.Domain.Aggregates;
+global using ProductEntity = NXAI.Product.Domain.Aggregates.Product;
+global using NXAI.Shared.Application.Contracts.Dtos;
+global using NXAI.Shared.Application.Contracts.ResultModels;
+global using NXAI.Shared.Application.Registrar;
+global using NXAI.Shared.Application.Services;
+global using NXAI.Shared;
+global using System.Reflection;

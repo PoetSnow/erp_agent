@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Description>NXAI AI Brain service (Config Store + regulation resolve)</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\NXAI.Shared.WebApi\NXAI.Shared.WebApi.csproj" />
+    <ProjectReference Include="..\NXAI.Brain\NXAI.Brain.Application.csproj" />
+  </ItemGroup>
+
+</Project>

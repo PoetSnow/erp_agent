@@ -1,0 +1,15 @@
+global using System.Net;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using NXAI.Infra.IdGenerater.Yitter;
+global using NXAI.Infra.Repository;
+global using NXAI.Devices.Application.Contracts.Dtos;
+global using NXAI.Devices.Application.Contracts.Enums;
+global using NXAI.Devices.Application.Contracts.Interfaces;
+global using NXAI.Customer.Application.Contracts.Interfaces;
+global using NXAI.Shared.Application.Contracts.ResultModels;
+global using NXAI.Shared.Application.Registrar;
+global using NXAI.Shared.Application.Services;
+global using NXAI.Shared;
+global using System.Reflection;

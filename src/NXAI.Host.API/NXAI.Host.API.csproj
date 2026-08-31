@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    <DockerfileContext>..\..</DockerfileContext>
+    <Description>NXAI monolith API host</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Update="swagger_miniprofiler.html" CopyToOutputDirectory="PreserveNewest" />
+    <Content Update="NLog\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Shared\NXAI.Shared.WebApi\NXAI.Shared.WebApi.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.System\NXAI.System.Application\NXAI.System.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.System\NXAI.System.API\NXAI.System.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.MasterData\NXAI.MasterData.Application\NXAI.MasterData.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.MasterData\NXAI.MasterData.API\NXAI.MasterData.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Customer\NXAI.Customer.Infrastructure\NXAI.Customer.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Customer\NXAI.Customer.Application\NXAI.Customer.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Customer\NXAI.Customer.API\NXAI.Customer.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Product\NXAI.Product.Infrastructure\NXAI.Product.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Product\NXAI.Product.Application\NXAI.Product.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Product\NXAI.Product.API\NXAI.Product.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Sales\NXAI.Sales.Infrastructure\NXAI.Sales.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Sales\NXAI.Sales.Application\NXAI.Sales.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Sales\NXAI.Sales.API\NXAI.Sales.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.SupplyChain\NXAI.SupplyChain.Infrastructure\NXAI.SupplyChain.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.SupplyChain\NXAI.SupplyChain.Application\NXAI.SupplyChain.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.SupplyChain\NXAI.SupplyChain.API\NXAI.SupplyChain.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Manufacturing\NXAI.Manufacturing.Infrastructure\NXAI.Manufacturing.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Manufacturing\NXAI.Manufacturing.Application\NXAI.Manufacturing.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Manufacturing\NXAI.Manufacturing.API\NXAI.Manufacturing.API.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Devices\NXAI.Devices.Infrastructure\NXAI.Devices.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Devices\NXAI.Devices.Application\NXAI.Devices.Application.csproj" />
+    <ProjectReference Include="..\Modules\NXAI.Devices\NXAI.Devices.Api\NXAI.Devices.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="swagger_miniprofiler.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

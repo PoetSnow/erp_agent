@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.Helper\NXAI.Infra.Helper.csproj" />
+    <ProjectReference Include="..\..\..\Infrastructures\NXAI.Infra.IdGenerater\NXAI.Infra.IdGenerater.csproj" />
+    <ProjectReference Include="..\..\..\Shared\NXAI.Shared.Application\NXAI.Shared.Application.csproj" />
+    <ProjectReference Include="..\NXAI.Product.Application.Contracts\NXAI.Product.Application.Contracts.csproj" />
+    <ProjectReference Include="..\NXAI.Product.Domain\NXAI.Product.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
